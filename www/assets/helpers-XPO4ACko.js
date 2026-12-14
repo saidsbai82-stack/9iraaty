@@ -1,0 +1,1 @@
+import{as as f,x as i}from"./index-CLi5XlwS.js";const l=()=>f();function u(e){if(e.length<2)return e.slice();for(let s=0;s<10;s++){const r=i(e);if(r.some((t,o)=>t!==e[o]))return r}return e.slice().reverse()}export{l as g,u as s};

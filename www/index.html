@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#6c5ce7" />
+    <meta name="description" content="عالم الحروف – تطبيق تعليمي لتعليم الأطفال اللغة العربية" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./icon.svg" />
+    <title>عالم الحروف – Huroofi World</title>
+    <!-- Shown instantly while the app loads, so the screen is never blank. React replaces it. -->
+    <style>
+      html, body { margin: 0; background: #fff8ee; }
+      #boot { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px;
+        background: linear-gradient(180deg, #e3dbff, #fff8ee 60%); font-family: system-ui, sans-serif; }
+      #boot img { width: 150px; height: 150px; border-radius: 38px; box-shadow: 0 10px 0 #4f46c8, 0 18px 30px rgba(91,79,214,.35); animation: bootBob 1.6s ease-in-out infinite; }
+      #boot b { font-size: 30px; color: #2d2a6e; text-shadow: 0 3px 0 #fff; }
+      #boot i { display: flex; gap: 8px; }
+      #boot i span { width: 12px; height: 12px; border-radius: 50%; background: #6c5ce7; animation: bootDot 1s ease-in-out infinite; }
+      #boot i span:nth-child(2) { animation-delay: .15s; } #boot i span:nth-child(3) { animation-delay: .3s; }
+      @keyframes bootBob { 50% { transform: translateY(-10px); } }
+      @keyframes bootDot { 50% { transform: translateY(-8px); opacity: .5; } }
+    </style>
+    <script type="module" crossorigin src="./assets/index-CLi5XlwS.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-HOdG4LHh.css">
+    <link rel="stylesheet" href="./theme.css">
+  </head>
+  <body>
+    <div id="root"><div id="boot"><img src="./boot-icon.png" alt="" /><b>عالم الحروف</b><i><span></span><span></span><span></span></i></div></div>
+  </body>
+</html>

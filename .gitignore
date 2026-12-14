@@ -1,0 +1,7 @@
+node_modules/
+.DS_Store
+.idea/
+*.jks
+*.keystore
+android/local.properties
+android/app/google-services.json

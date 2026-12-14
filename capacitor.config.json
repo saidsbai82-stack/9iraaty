@@ -1,0 +1,23 @@
+{
+  "appId": "com.huroofi.world",
+  "appName": "عالم الحروف",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#FBF4E6",
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  },
+  "server": { "androidScheme": "https" },
+  "plugins": {
+    "CapacitorUpdater": {
+      "autoUpdate": false,
+      "statsUrl": "",
+      "resetWhenUpdate": true,
+      "autoDeleteFailed": true,
+      "autoDeletePrevious": true,
+      "appReadyTimeout": 15000
+    },
+    "PushNotifications": { "presentationOptions": ["badge", "sound", "alert"] }
+  }
+}

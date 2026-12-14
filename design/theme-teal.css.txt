@@ -1,0 +1,60 @@
+/* عالم الحروف — theme.css (design system: teal + orange). Visual restyle only; no logic/content changes.
+   Tokens from daftari-design-system.md. Font: Cairo (SIL OFL), bundled in ./fonts for offline use. */
+@font-face{font-family:"Cairo";font-style:normal;font-weight:200 1000;font-display:swap;
+  src:url(./fonts/cairo-arabic-wght-normal.woff2) format("woff2-variations");
+  unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:"Cairo";font-style:normal;font-weight:200 1000;font-display:swap;
+  src:url(./fonts/cairo-latin-wght-normal.woff2) format("woff2-variations");
+  unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{
+  --font:"Cairo","Baloo Bhaijaan 2","Segoe UI",Tahoma,sans-serif;
+  --sky:#008998; --sky-d:#06423E;
+  --ink:#1A1A1A; --ink-soft:#786F69; --line:#E6ECEE; --card:#fff;
+  --bg:#F5F6F9;
+  --p900:#06423E; --teal:#008998; --orange:#F68334; --orange-l:#FA9546;
+  --shadow-soft:0 10px 30px rgba(6,66,62,.08);
+}
+html,body,.app-bg{background:#F5F6F9 !important}
+body{font-family:var(--font) !important}
+
+/* clean scene: no sun / clouds, only very faint floating letters */
+.scene-bg .sun,.scene-bg .cloud{display:none !important}
+.scene-bg .floater{color:#008998 !important;opacity:.09 !important}
+
+/* header */
+.topbar{background:#fff !important;box-shadow:0 2px 14px rgba(6,66,62,.07) !important}
+.topbar .ttl{color:#1A1A1A !important;font-weight:800 !important;text-shadow:none !important}
+.round-btn{background:#fff !important;border:1px solid #E6ECEE !important;border-radius:16px !important;color:#06423E !important;
+  box-shadow:0 6px 16px rgba(6,66,62,.08) !important}
+.star-pill{background:#FFF5EA !important;border:1.5px solid #FFD9B3 !important;color:#7A3A14 !important;
+  box-shadow:0 6px 14px rgba(246,131,52,.14) !important;font-weight:800 !important}
+
+/* floating bottom nav: white, big radius, active tab raised on a pale-teal halo with a small dash */
+.bottom-nav{bottom:10px !important;width:min(560px,calc(100vw - 24px)) !important;border-radius:36px !important;border:0 !important;
+  background:#fff !important;box-shadow:0 10px 30px rgba(6,66,62,.16) !important}
+.bottom-nav .nl{color:#786F69 !important;font-weight:700 !important}
+.bottom-nav .nb{background:linear-gradient(135deg,color-mix(in srgb,var(--nc) 16%,#fff),color-mix(in srgb,var(--nc) 7%,#fff)) !important;border-radius:16px !important}
+.bottom-nav button.on{background:#EEFAFE !important;border-radius:22px !important}
+.bottom-nav button.on .nb{background:linear-gradient(135deg,color-mix(in srgb,var(--nc) 58%,#fff),var(--nc)) !important;
+  border:0 !important;box-shadow:0 8px 14px color-mix(in srgb,var(--nc) 38%,transparent) !important}
+.bottom-nav button.on .nl{color:#06423E !important}
+.bottom-nav button.on .nl:after{content:"";display:block;width:16px;height:3px;border-radius:3px;background:var(--nc);margin:1px auto 0}
+
+/* home: hero card (deep teal) + orange CTA */
+.hx-hero{background:linear-gradient(135deg,#108273 0%,#075C60 55%,#06423E 100%) !important;border:1px solid #557576 !important;
+  border-radius:24px !important;box-shadow:0 12px 28px rgba(6,66,62,.25) !important}
+.hx-hero:after{background:radial-gradient(60% 100% at 30% 100%,rgba(255,255,255,.14),transparent 70%),radial-gradient(50% 100% at 85% 100%,rgba(255,255,255,.1),transparent 70%) !important}
+.hx-cta{background:linear-gradient(90deg,#F68334,#FA9546) !important;color:#fff !important;border-radius:22px !important;
+  box-shadow:0 8px 20px rgba(246,131,52,.35) !important}
+
+/* home: gradient icon tiles with a glow in their own colour, white cards, capsule "more" buttons */
+.hx-mc,.hx-fc{border-radius:22px !important;
+  background:linear-gradient(135deg,color-mix(in srgb,var(--c) 55%,#fff),var(--c)) !important;
+  box-shadow:0 10px 18px color-mix(in srgb,var(--c) 35%,transparent) !important}
+.hx-mc b{text-shadow:0 1px 2px rgba(0,0,0,.18) !important;font-weight:800 !important}
+.hx-pt{background:#fff !important;border:1px solid #E6ECEE !important;border-radius:20px !important;box-shadow:0 10px 30px rgba(6,66,62,.08) !important}
+.hx-pt b,.hx-sec h2{color:#1A1A1A !important;font-weight:800 !important}
+.hx-more{background:#F1FCFD !important;color:#008998 !important;border:1px solid #CDEFF3 !important;box-shadow:none !important}
+
+/* remove the green-hills illustration from the background scene */
+.scene-bg svg{display:none !important}

@@ -1,0 +1,61 @@
+/* عالم الحروف — theme.css : visual restyle only (colors, shapes, background). No logic/content changes. */
+:root{
+  --sky:#6c5ce7; --sky-d:#4f46c8;
+  --ink:#2d2a6e; --ink-soft:#6b6aa0; --line:#e6e0ff; --card:#fff;
+  --bg:#fff8ee;
+}
+html,body,body,.app-bg{
+  background:
+    radial-gradient(60% 34% at 100% 0%,#e3dbff 0,transparent 72%),
+    radial-gradient(50% 30% at 0% 38%,#efe9ff 0,transparent 72%),
+    radial-gradient(60% 34% at 100% 92%,#e8e0ff 0,transparent 72%),
+    #fff8ee !important;
+  background-attachment:fixed !important;
+}
+/* soft lavender scene instead of sun & blue clouds */
+.scene-bg .sun{display:none !important}
+.scene-bg .cloud,.scene-bg .cloud:before,.scene-bg .cloud:after{background:#ece7ff !important;filter:none !important}
+.scene-bg .cloud{opacity:.8 !important}
+.scene-bg .floater{color:#c4b5fd !important;opacity:.35 !important}
+.scene-bg:before,.scene-bg:after{
+  content:"";position:absolute;z-index:0;pointer-events:none;
+  background:linear-gradient(160deg,#fde68a,#fbbf24);
+  clip-path:polygon(50% 0%,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%);
+}
+.scene-bg:before{top:86px;right:18px;width:34px;height:34px}
+.scene-bg:after{bottom:130px;left:16px;width:24px;height:24px;opacity:.8}
+
+/* top bar buttons */
+.round-btn{background:#fff !important;border:2px solid #e6e0ff !important;color:#5b4fd6 !important;
+  box-shadow:0 4px 0 #ddd6fe,0 8px 16px rgba(91,79,214,.14) !important}
+.star-pill{background:linear-gradient(180deg,#fffdf5,#fff3c4) !important;border:3px solid #fcd34d !important;color:#92400e !important;
+  box-shadow:0 4px 0 #f59e0b66,0 8px 16px rgba(245,158,11,.18) !important}
+
+/* bottom nav: docked white bar, active tab on a light lavender rectangle */
+.bottom-nav{bottom:0 !important;width:min(560px,100vw) !important;border-radius:28px 28px 0 0 !important;border:0 !important;
+  border-top:1px solid #ece7ff !important;background:#fff !important;
+  box-shadow:0 -6px 24px rgba(91,79,214,.13) !important;padding-bottom:calc(6px + env(safe-area-inset-bottom,0px)) !important}
+.bottom-nav .nl{color:#6b6aa0 !important}
+.bottom-nav button.on{background:#ede9fe !important;border-radius:18px !important}
+.bottom-nav button.on .nb{background:transparent !important;border:0 !important;box-shadow:none !important;transform:none !important}
+.bottom-nav button.on .nl{color:#4f46c8 !important;transform:none !important}
+
+/* home: hero card */
+.hx-hero{background:radial-gradient(120% 90% at 15% 15%,#8e80f7,#6c5ce7 55%,#4f46c8) !important;
+  box-shadow:0 10px 24px rgba(91,79,214,.32) !important;border-radius:30px !important}
+.hx-hero:after{background:radial-gradient(60% 100% at 30% 100%,rgba(255,255,255,.55),transparent 70%),radial-gradient(50% 100% at 85% 100%,rgba(255,255,255,.4),transparent 70%) !important}
+.hx-cta{background:#fff !important;color:#4f46c8 !important;box-shadow:0 4px 0 #ddd6fe,0 8px 16px rgba(0,0,0,.12) !important}
+
+/* home: tiles (main, pastel, featured) */
+.hx-mc{border-radius:26px !important;
+  box-shadow:0 6px 0 color-mix(in srgb,var(--c) 62%,#000),0 12px 20px color-mix(in srgb,var(--c) 28%,transparent) !important}
+.hx-mc b{background:#fff;color:#2d2a6e !important;text-shadow:none !important;border-radius:999px;padding:3px 8px;font-size:.8rem !important}
+.hx-pt{background:#fff !important;border:2px solid color-mix(in srgb,var(--c) 32%,#fff) !important;
+  box-shadow:0 4px 0 color-mix(in srgb,var(--c) 28%,#fff) !important}
+.hx-pt b,.hx-sec h2{color:#2d2a6e !important}
+.hx-fc{border-radius:24px !important}
+.hx-more{background:#fff !important;color:#5b4fd6 !important;border:2px solid #ddd6fe !important;box-shadow:0 3px 0 #c4b5fd !important}
+
+/* top bar: soft lavender fade instead of the old sky-blue band */
+.topbar{background:linear-gradient(180deg,#e9e3ff 0,rgba(233,227,255,.0) 100%) !important;box-shadow:none !important}
+.topbar .ttl{color:#2d2a6e !important;text-shadow:none !important}
